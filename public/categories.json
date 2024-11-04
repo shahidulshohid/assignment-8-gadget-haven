@@ -1,10 +1,5 @@
 [
     {
-      "id": 7,
-      "category": "All Product",
-      "slug": "All Product"
-    },
-    {
       "id": 1,
       "category": "Laptops",
       "slug": "laptops"

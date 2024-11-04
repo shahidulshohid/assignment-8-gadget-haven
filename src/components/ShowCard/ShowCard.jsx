@@ -2,7 +2,6 @@ import SingleProduct from "../SingleProduct/SingleProduct";
 import { getAllFavorites } from "../../Utilies/Utilies";
 import { useEffect, useState } from "react";
 
-// eslint-disable-next-line no-unused-vars
 const ShowCard = () => {
   const [product, setProduct] = useState([]);
   useEffect(() => {

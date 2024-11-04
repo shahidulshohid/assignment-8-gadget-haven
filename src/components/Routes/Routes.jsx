@@ -31,7 +31,7 @@ const router = createBrowserRouter([
       {
         path: "/card/:id",
         element: <CardDetails></CardDetails>,
-        loader: () => fetch("../gadgetCards.json"),
+        loader: () => fetch("./gadgetCards.json"),
       },
       {
         path: "/statistics",
