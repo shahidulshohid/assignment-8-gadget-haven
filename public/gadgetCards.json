@@ -1,0 +1,213 @@
+[
+      {
+        "product_id": 3,
+        "product_title": "Galaxy X Phone",
+        "product_image": "https://i.ibb.co.com/ZGBMTWc/samsung-galaxy-a03s-1.jpg",
+        "category": "Phones",
+        "price": 799.99,
+        "description": "A premium smartphone with advanced camera and display technology.",
+        "specifications": [
+          "Screen: 6.5-inch Super AMOLED",
+          "Processor: Snapdragon 888",
+          "RAM: 8GB",
+          "Storage: 128GB",
+          "Battery: 4500mAh"
+        ],
+        "availability": true,
+        "rating": 4.5,
+        "warranty": "1 year"
+      },
+      {
+        "product_id": 4,
+        "product_title": "Pixel One",
+        "product_image": "https://i.ibb.co.com/Hdfw52k/samsung-galaxy-a12-nacho-portada-1713849900-4134.jpg",
+        "category": "Phones",
+        "price": 699.99,
+        "description": "Compact phone with amazing camera features and smooth software.",
+        "specifications": [
+          "Screen: 5.8-inch OLED",
+          "Processor: Google Tensor",
+          "RAM: 6GB",
+          "Storage: 128GB",
+          "Battery: 4000mAh"
+        ],
+        "availability": false,
+        "rating": 4.6,
+        "warranty": "1 year"
+      },
+      {
+        "product_id": 5,
+        "product_title": "SmartFit Watch 3",
+        "product_image": "https://i.ibb.co.com/Mg6M2gp/istockphoto-515311485-612x612.jpg",
+        "category": "Smart Watches",
+        "price": 199.99,
+        "description": "A smart fitness watch with heart rate monitor and GPS.",
+        "specifications": [
+          "Display: 1.4-inch OLED",
+          "Battery: Up to 7 days",
+          "Water Resistance: 5 ATM",
+          "Sensors: Heart Rate, GPS, Sleep Tracker"
+        ],
+        "availability": false,
+        "rating": 4.2,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 6,
+        "product_title": "Watch Series 8",
+        "product_image": "https://i.ibb.co.com/rs36rdg/smartwatch-collection-realistic-icons-isolated-260nw-1953584863.webp",
+        "category": "Smart Watches",
+        "price": 399.99,
+        "description": "A premium smartwatch with advanced health tracking and apps.",
+        "specifications": [
+          "Display: 1.8-inch OLED",
+          "Battery: Up to 18 hours",
+          "Water Resistance: 50 meters",
+          "Sensors: Heart Rate, ECG, Blood Oxygen"
+        ],
+        "availability": true,
+        "rating": 4.8,
+        "warranty": "1 year"
+      },
+      {
+        "product_id": 7,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/NpZwgm0/flat-lay-with-woman-fashion-accessories-1308163-13607.jpg",
+        "category": "Accessories",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 8,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/6DpKf46/depositphotos-241907032-stock-photo-top-view-watches-lipstick-earrings.webp",
+        "category": "Accessories",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 9,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/W5Tb0Lm/Apple-Mac-Book-Pro-14-16-inch-10182021-big-jpg-large.jpg",
+        "category": "MacBook",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 10,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/vJY4X8C/macbook-pro-2023-m2-chip-600nw-2328203513.webp",
+        "category": "MacBook",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 11,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/cLcPLP2/pexels-jessbaileydesign-788946.jpg",
+        "category": "Iphone",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 12,
+        "product_title": "Mini PowerBank 10000mAh",
+        "product_image": "https://i.ibb.co.com/3mJr1nb/3df5ca6a9b470f715b085991144a5b76e70da975.jpg",
+        "category": "Iphone",
+        "price": 24.99,
+        "description": "Portable power bank for charging phones and small devices.",
+        "specifications": [
+          "Capacity: 10000mAh",
+          "Ports: 1 USB-A, 1 USB-C",
+          "Charging Speed: 10W",
+          "Features: Compact design, LED indicator"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "6 months"
+      },
+      {
+        "product_id": 1,
+        "product_title": "UltraBook Pro 15",
+        "product_image": "https://i.ibb.co.com/Dw3T46R/Untisstled.jpg",
+        "category": "Laptops",
+        "price": 1299.99,
+        "description": "A powerful and sleek laptop for professionals and creators.",
+        "specifications": [
+          "Processor: Intel Core i7",
+          "RAM: 16GB DDR4",
+          "Storage: 512GB SSD",
+          "Display: 15.6-inch FHD",
+          "Battery: 10 hours"
+        ],
+        "availability": true,
+        "rating": 4.8,
+        "warranty": "1 year"
+      },
+      {
+        "product_id": 2,
+        "product_title": "LiteBook Air 13",
+        "product_image": "https://i.ibb.co.com/qD9j8Dn/Untitled.jpg",
+        "category": "Laptops",
+        "price": 899.99,
+        "description": "Lightweight laptop for everyday tasks and entertainment.",
+        "specifications": [
+          "Processor: Intel Core i5",
+          "RAM: 8GB DDR4",
+          "Storage: 256GB SSD",
+          "Display: 13.3-inch Retina",
+          "Battery: 12 hours"
+        ],
+        "availability": true,
+        "rating": 4.3,
+        "warranty": "1 year"
+      }
+    ]
+  
+  
+  
