@@ -1,5 +1,10 @@
 [
     {
+      "id": 7,
+      "category": "All Product",
+      "slug": "All Product"
+    },
+    {
       "id": 1,
       "category": "Laptops",
       "slug": "laptops"
@@ -15,17 +20,17 @@
       "slug": "accessories"
     },
     {
-      "id": 3,
+      "id": 4,
       "category": "Smart Watches",
       "slug": "smart watches"
     },
     {
-      "id": 3,
+      "id": 5,
       "category": "MacBook",
       "slug": "macBook"
     },
     {
-      "id": 3,
+      "id": 6,
       "category": "Iphone",
       "slug": "iphone"
     }

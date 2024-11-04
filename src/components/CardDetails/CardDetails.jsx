@@ -1,6 +1,7 @@
 import { CiShoppingCart, CiHeart } from "react-icons/ci";
 import { useEffect, useState } from "react";
 import { useLoaderData, useParams } from "react-router-dom";
+import { addFavorite } from "../../Utilies/Utilies";
 
 const CardDetails = () => {
   const { id } = useParams();
@@ -11,6 +12,10 @@ const CardDetails = () => {
     const singleData = data.find((card) => card.product_id == id);
     setCardData(singleData);
   }, [data, id]);
+
+  const handleFavorite = product => {
+    addFavorite(product)
+  }
   return (
     <div>
         <div className="bg-[#9538E2] pb-36">
@@ -78,7 +83,7 @@ const CardDetails = () => {
           </div>
           <div className="flex items-center gap-2">
             <div className="flex bg-[#9538E2] px-2 md:px-4 py-1 md:py-2 rounded-full items-center md:gap-2">
-              <button className="text-white text:sm lg:text-xl font-semibold">Add To Card</button>
+              <button onClick={()=> handleFavorite(cardData)} className="text-white text:sm lg:text-xl font-semibold">Add To Card</button>
                 <CiShoppingCart className='text-white' size={20} />
             </div>
             <div className="border-2 rounded-full w-10 h-10 flex justify-center items-center bg-white">

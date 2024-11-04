@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 const GadgetCarts = () => {
   const { category } = useParams();
   const data = useLoaderData();
-  console.log(data);
   const [gadgets, setGadgets] = useState([]);
+
   useEffect(() => {
     if (category) {
       const filteredByCategory = [...data].filter(
