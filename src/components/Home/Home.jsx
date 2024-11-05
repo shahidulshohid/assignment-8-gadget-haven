@@ -6,7 +6,7 @@ import { useEffect } from "react";
 const Home = () => {
     const categories = useLoaderData()
     useEffect(()=>{
-        document.title = 'Home | Gadget Heaven'
+        document.title = 'Gadget | Gadget Heaven'
       },[])
 
     return (
