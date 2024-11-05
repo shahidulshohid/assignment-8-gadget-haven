@@ -50,6 +50,12 @@ const Navbar = () => {
             >
               Dashboard
             </NavLink>
+            <NavLink
+            to="/contact"
+            className="text-lg font-semibold mr-5 px-4 py-2"
+          >
+            Contact Us
+          </NavLink>
           </ul>
         </div>
         <Link to='/' className="text-xl font-bold">Gadget Heaven</Link>
@@ -73,6 +79,12 @@ const Navbar = () => {
             className="text-lg font-semibold mr-5 px-4 py-2"
           >
             Dashboard
+          </NavLink>
+          <NavLink
+            to="/contact"
+            className="text-lg font-semibold mr-5 px-4 py-2"
+          >
+            Contact Us
           </NavLink>
         </ul>
       </div>

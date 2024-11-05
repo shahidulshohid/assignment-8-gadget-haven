@@ -6,6 +6,7 @@ import Home from "../Home/Home";
 import GadgetCarts from "../GadgetCards/GadgetCards";
 import CardDetails from "../CardDetails/CardDetails";
 import ErrorPage from "../ErrorPage/ErrorPage";
+import ContactPage from "../ContactPage/ContactPage";
 
 const router = createBrowserRouter([
   {
@@ -42,6 +43,10 @@ const router = createBrowserRouter([
       {
         path: "/dashboard",
         element: <Dashboard></Dashboard>
+      },
+      {
+        path: "/contact",
+        element: <ContactPage></ContactPage>
       },
     ],
   },
