@@ -1,19 +1,25 @@
 import SingleProduct from "../SingleProduct/SingleProduct";
 import { getAllFavorites } from "../../Utilies/Utilies";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import modalImg from '../../assets/Group.png'
 import { useNavigate } from "react-router-dom";
 
 const ShowCard = () => {
   const [showModal, setShowModal] = useState(false)
   const navigate = useNavigate()
-  const data = getAllFavorites();
-  const [product, setProduct] = useState(data);
+  // const data = getAllFavorites();
+  const [product, setProduct] = useState([]);
+
+  useEffect(()=>{
+    const loadData = getAllFavorites();
+    setProduct(loadData)
+  }, [])
+
   const handleSorted = () => {
-    const sorted = [...data].sort((a, b)=>b.price - a.price)
+    const sortByBtn = getAllFavorites();
+    const sorted = sortByBtn.sort((a, b)=>b.price - a.price)
     setProduct(sorted)
   }
-
 
   const closeModal = ()=> {
     setShowModal(false)

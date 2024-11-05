@@ -31,11 +31,9 @@ export {addFavorite, getAllFavorites}
 
 
 // for wishlist====================
-
-
 //get all product from local storage
 const getAllWishlist = ()=> {
-    const all = localStorage.getItem('favorites')
+    const all = localStorage.getItem('whishList')
     if(all){
         const favorites =JSON.parse(all)
         return favorites
@@ -49,11 +47,11 @@ const getAllWishlist = ()=> {
 
 // add a product to local storage
 const addWishlist = product => {
-    const favorites = getAllFavorites()
+    const favorites = getAllWishlist()
     const isExist = favorites.find(item => item.product_id === product.product_id)
     if(isExist) return toast.error('Product already Exist!');
     favorites.push(product)
-    localStorage.setItem('favorites', JSON.stringify(favorites))
+    localStorage.setItem('whishList', JSON.stringify(favorites))
     toast.success('Successfully added!');
 }
 

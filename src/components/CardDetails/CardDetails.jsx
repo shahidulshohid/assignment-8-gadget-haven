@@ -1,20 +1,29 @@
 import { CiShoppingCart, CiHeart } from "react-icons/ci";
 import { useEffect, useState } from "react";
 import { useLoaderData, useParams } from "react-router-dom";
-import { addFavorite } from "../../Utilies/Utilies";
+import { addFavorite, addWishlist } from "../../Utilies/Utilies";
 
 const CardDetails = () => {
   const { id } = useParams();
   const data = useLoaderData();
   const [cardData, setCardData] = useState({});
+  const [wishListData, setWishListData] = useState({});
 
   useEffect(() => {
     const singleData = data.find((card) => card.product_id == id);
     setCardData(singleData);
   }, [data, id]);
-
   const handleFavorite = product => {
     addFavorite(product)
+  }
+
+  
+  useEffect(() => {
+    const allData = data.find((card) => card.product_id == id);
+    setWishListData(allData);
+  }, [data, id]);
+  const handleWishList = product => {
+    addWishlist(product)
   }
   return (
     <div>
@@ -86,7 +95,7 @@ const CardDetails = () => {
               <button onClick={()=> handleFavorite(cardData)} className="text-white text:sm lg:text-xl font-semibold">Add To Card</button>
                 <CiShoppingCart className='text-white' size={20} />
             </div>
-            <div className="border-2 rounded-full w-10 h-10 flex justify-center items-center bg-white">
+            <div onClick={()=> handleWishList(wishListData)} className="border-2 rounded-full w-10 h-10 flex justify-center items-center bg-white">
               <CiHeart size={20} />
             </div>
           </div>

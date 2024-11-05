@@ -4,7 +4,7 @@
     "product_title": "Galaxy X Phone",
     "product_image": "https://i.ibb.co.com/ZGBMTWc/samsung-galaxy-a03s-1.jpg",
     "category": "Phones",
-    "price": 799.99,
+    "price": 25.99,
     "description": "A premium smartphone with advanced camera and display technology.",
     "specifications": [
       "1. Screen: 6.5-inch Super AMOLED",
@@ -22,7 +22,7 @@
     "product_title": "Pixel One",
     "product_image": "https://i.ibb.co.com/Hdfw52k/samsung-galaxy-a12-nacho-portada-1713849900-4134.jpg",
     "category": "Phones",
-    "price": 699.99,
+    "price": 85.99,
     "description": "Compact phone with amazing camera features and smooth software.",
     "specifications": [
       "1. Screen: 5.8-inch OLED",
@@ -40,7 +40,7 @@
     "product_title": "SmartFit Watch 3",
     "product_image": "https://i.ibb.co.com/Mg6M2gp/istockphoto-515311485-612x612.jpg",
     "category": "Smart Watches",
-    "price": 199.99,
+    "price": 150.99,
     "description": "A smart fitness watch with heart rate monitor and GPS.",
     "specifications": [
       "1. Display: 1.4-inch OLED",
@@ -57,7 +57,7 @@
     "product_title": "Watch Series 8",
     "product_image": "https://i.ibb.co.com/rs36rdg/smartwatch-collection-realistic-icons-isolated-260nw-1953584863.webp",
     "category": "Smart Watches",
-    "price": 399.99,
+    "price": 50.99,
     "description": "A premium smartwatch with advanced health tracking and apps.",
     "specifications": [
       "1. Display: 1.8-inch OLED",
@@ -91,7 +91,7 @@
     "product_title": "Mini PowerBank 10000mAh",
     "product_image": "https://i.ibb.co.com/6DpKf46/depositphotos-241907032-stock-photo-top-view-watches-lipstick-earrings.webp",
     "category": "Accessories",
-    "price": 24.99,
+    "price": 66.99,
     "description": "Portable power bank for charging phones and small devices.",
     "specifications": [
       "1. Capacity: 10000mAh",
@@ -108,7 +108,7 @@
     "product_title": "Mini PowerBank 10000mAh",
     "product_image": "https://i.ibb.co.com/W5Tb0Lm/Apple-Mac-Book-Pro-14-16-inch-10182021-big-jpg-large.jpg",
     "category": "MacBook",
-    "price": 24.99,
+    "price": 120.99,
     "description": "Portable power bank for charging phones and small devices.",
     "specifications": [
       "1. Capacity: 10000mAh",
@@ -125,7 +125,7 @@
     "product_title": "Mini PowerBank 10000mAh",
     "product_image": "https://i.ibb.co.com/vJY4X8C/macbook-pro-2023-m2-chip-600nw-2328203513.webp",
     "category": "MacBook",
-    "price": 24.99,
+    "price": 200.99,
     "description": "Portable power bank for charging phones and small devices.",
     "specifications": [
       "1. Capacity: 10000mAh",
@@ -142,7 +142,7 @@
     "product_title": "Mini PowerBank 10000mAh",
     "product_image": "https://i.ibb.co.com/cLcPLP2/pexels-jessbaileydesign-788946.jpg",
     "category": "Iphone",
-    "price": 24.99,
+    "price": 300.99,
     "description": "Portable power bank for charging phones and small devices.",
     "specifications": [
       "1. Capacity: 10000mAh",
@@ -159,7 +159,7 @@
     "product_title": "Mini PowerBank 10000mAh",
     "product_image": "https://i.ibb.co.com/3mJr1nb/3df5ca6a9b470f715b085991144a5b76e70da975.jpg",
     "category": "Iphone",
-    "price": 24.99,
+    "price": 35.99,
     "description": "Portable power bank for charging phones and small devices.",
     "specifications": [
       "1. Capacity: 10000mAh",
