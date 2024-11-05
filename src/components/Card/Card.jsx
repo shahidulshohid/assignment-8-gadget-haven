@@ -14,7 +14,7 @@ const Card = ({ product }) => {
         <h2 className="card-title text-2xl font-semibold">{product_title}</h2>
         <p className="text-[#09080F99] text-xl font-semibold">Price: {price}</p>
         <div className="card-actions justify-start">
-          <Link to={`card/${product_id}`}><button className="bt border border-yellow-600 p-3 rounded-full my-2 text-xl font-semibold text-[#9538E2]">View Details</button></Link>
+          <Link to={`/card/${product_id}`}><button className="bt border border-yellow-600 p-3 rounded-full my-2 text-xl font-semibold text-[#9538E2]">View Details</button></Link>
         </div>
       </div>
     </div>

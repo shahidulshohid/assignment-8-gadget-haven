@@ -1,4 +1,4 @@
-import {useState } from "react";
+import {useEffect, useState } from "react";
 import ShowCard from "../ShowCard/ShowCard";
 import ShowWishlist from "../ShowWishlist/ShowWishlist";
 const Dashboard = () => {
@@ -6,6 +6,11 @@ const Dashboard = () => {
   const handelToggle = toggle => {
     setToggle(toggle)
   }
+
+  useEffect(()=>{
+    document.title = 'Dashboard | Gadget Heaven'
+  },[])
+
   return (
     <>
       <div className="bg-[#9538E2]">

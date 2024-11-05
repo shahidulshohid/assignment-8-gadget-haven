@@ -9,7 +9,7 @@ const GadgetCarts = () => {
 
   useEffect(() => {
     if (category) {
-      const filteredByCategory = [...data].filter(
+      const filteredByCategory = data.filter( 
         (gadget) => gadget.category === category
       );
       setGadgets(filteredByCategory);

@@ -1,9 +1,14 @@
 import { Outlet, useLoaderData } from "react-router-dom";
 import Banner from "../Banner/Banner";
 import Categories from "../Categories/Categories";
+import { useEffect } from "react";
 
 const Home = () => {
     const categories = useLoaderData()
+    useEffect(()=>{
+        document.title = 'Home | Gadget Heaven'
+      },[])
+
     return (
         <div>
             <Banner></Banner>

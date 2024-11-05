@@ -5,33 +5,35 @@ import Dashboard from "../Dashboard/Dashboard";
 import Home from "../Home/Home";
 import GadgetCarts from "../GadgetCards/GadgetCards";
 import CardDetails from "../CardDetails/CardDetails";
+import ErrorPage from "../ErrorPage/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout></MainLayout>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
         path: "/",
         element: <Home></Home>,
-        loader: () => fetch("../categories.json"),
+        loader: () => fetch("/categories.json"),
         children: [
           {
             path: "/",
             element: <GadgetCarts></GadgetCarts>,
-            loader: () => fetch("../gadgetCards.json"),
+            loader: () => fetch("/gadgetCards.json"),
           },
           {
             path: "/category/:category",
             element: <GadgetCarts></GadgetCarts>,
-            loader: () => fetch("../gadgetCards.json"),
+            loader: () => fetch("/gadgetCards.json"),
           },
         ],
       },
       {
         path: "/card/:id",
         element: <CardDetails></CardDetails>,
-        loader: () => fetch("./gadgetCards.json"),
+        loader: () => fetch("/gadgetCards.json"),
       },
       {
         path: "/statistics",

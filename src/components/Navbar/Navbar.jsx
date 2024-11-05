@@ -2,17 +2,14 @@ import './Navbar.css'
 import { CiShoppingCart, CiHeart  } from "react-icons/ci";
 import { Link, NavLink, useLocation } from "react-router-dom";
 const Navbar = () => {
-  
   const location = useLocation()
   const navbarClass =
-    location.pathname === '/statistics'
-      ? ''
-      : location.pathname === '/dashboard'
-      ? ''
-      : ' ';
+       location.pathname === '/'
+      ? 'bg-[#9538E2] text-white'
+      : 'text-[#9538E2]';
 
   return (
-    <div className={`navbar w-11/12 mx-auto bg-[#9538E2] rounded-t-xl ${navbarClass}`}>
+    <div className={`navbar w-11/12 mx-auto rounded-t-xl ${navbarClass}`}>
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -37,43 +34,43 @@ const Navbar = () => {
           >
             <NavLink
               to="/"
-              className="text-lg font-semibold mr-5 text-white"
+              className="text-lg font-semibold mr-5 px-4 py-2"
             >
               Home
             </NavLink>
             <NavLink
               to="/statistics"
-              className="text-lg font-semibold mr-5 text-white"
+              className="text-lg font-semibold mr-5 px-4 py-2"
             >
               Statistics
             </NavLink>
             <NavLink
               to="/dashboard"
-              className="text-lg font-semibold mr-5 text-white"
+              className="text-lg font-semibold mr-5 px-4 py-2"
             >
               Dashboard
             </NavLink>
           </ul>
         </div>
-        <Link to='/' className="text-xl font-bold text-white">Gadget Heaven</Link>
+        <Link to='/' className="text-xl font-bold">Gadget Heaven</Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <NavLink
             to="/"
-            className="text-lg font-semibold mr-5 text-white"
+            className="text-lg font-semibold mr-5 px-4 py-2"
           >
             Home
           </NavLink>
           <NavLink
             to="/statistics"
-            className="text-lg font-semibold mr-5 text-white"
+            className="text-lg font-semibold mr-5 px-4 py-2"
           >
             Statistics
           </NavLink>
           <NavLink
             to="/dashboard"
-            className="text-lg font-semibold mr-5 text-white"
+            className="text-lg font-semibold mr-5 px-4 py-2"
           >
             Dashboard
           </NavLink>
@@ -81,10 +78,10 @@ const Navbar = () => {
       </div>
       <div className="navbar-end">
         <div className="flex gap-2">
-          <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white">
+          <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiShoppingCart size={20} />
           </div>
-          <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white">
+          <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiHeart size={20} />
           </div>
         </div>
