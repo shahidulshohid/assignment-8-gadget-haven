@@ -77,10 +77,11 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end">
-        <div className="flex gap-2">
+        <div className="flex gap-3">
           <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiShoppingCart size={20} />
           </div>
+          {/* <p className=' bg-white text-black w-6 h-6 flex justify-center items-center rounded-full'>{data.length}</p> */}
           <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiHeart size={20} />
           </div>

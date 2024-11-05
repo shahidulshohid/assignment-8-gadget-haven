@@ -2,10 +2,11 @@ import SingleProduct from "../SingleProduct/SingleProduct";
 import { getAllFavorites } from "../../Utilies/Utilies";
 import { useState } from "react";
 import modalImg from '../../assets/Group.png'
+import { useNavigate } from "react-router-dom";
 
 const ShowCard = () => {
   const [showModal, setShowModal] = useState(false)
-
+  const navigate = useNavigate()
   const data = getAllFavorites();
   const [product, setProduct] = useState(data);
   const handleSorted = () => {
@@ -14,7 +15,10 @@ const ShowCard = () => {
   }
 
 
-  const closeModal = ()=> setShowModal(false)
+  const closeModal = ()=> {
+    setShowModal(false)
+    navigate('/')
+  }
   const MyModal = () => {
     return (
       <>
@@ -26,15 +30,13 @@ const ShowCard = () => {
         </div>
       <h3 className="my-3 text-2xl font-bold">Payment Successfully </h3>
       <p className="text-sm font-semibold mb-4 text-gray-500">Thanks for purchasing. <br/> Total:2449.96</p>
-      <button onClick={closeModal} className="bg-gray-200 w-full rounded-full py-2">Close</button>
+      <button onClick={closeModal} className="bg-gray-200 w-full rounded-full py-2 text-xl font-bold">Close</button>
       </div>
       </div>
       </>
     )
   }
   
-
-
   return (
     <div>
       
