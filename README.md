@@ -9,8 +9,8 @@
   - Technologies used: I have used many technologies here like tailwind css, daisyUi, react icons, react, react toastify.
 
   - 3 key features of my project:
-  1. I added a button in the banner section. That will be used to add the money in main balance.
-  2. I added a button in the card section. That will be used to buy 6 players and also.
-  3. I added a toggle button. To use that button, we can move available players and selected players.
+  1. I added a attractive navbar in my project.
+  2. I added a created a category section in project. That will help you to search all Gadget items in project and added a add to card btn. That will help you to add the product as you wish.
+  3. I added a contact form, so that you can contact use very easily. etc
 
 
