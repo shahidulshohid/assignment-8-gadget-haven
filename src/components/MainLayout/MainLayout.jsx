@@ -19,7 +19,7 @@ const MainLayout = () => {
     }, [])
     
     //purchase btn disable
-    const [btn, setBtn] = useState(true)
+    const [btn, setBtn] = useState(false)
     const func = (param)=> {
         setBtn(param)
     }
