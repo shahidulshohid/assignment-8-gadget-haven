@@ -32,7 +32,7 @@ const GadgetCarts = () => {
         ))}
       </div>
       {
-        category === 'Monitor' && <h1 className="text-7xl text-[#9538E2] font-bold text-center mt-20">Data not Found</h1>
+        category === 'Power Banks' && <h1 className="text-7xl text-[#9538E2] font-bold text-center mt-20">Data not Found</h1>
       }
     </>
   );

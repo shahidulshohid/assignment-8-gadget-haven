@@ -191,10 +191,82 @@
   },
   {
     "product_id": 2,
-    "product_title": "LiteBook Air 13",
+    "product_title": "Apple company 13",
     "product_image": "https://i.ibb.co.com/qD9j8Dn/Untitled.jpg",
     "category": "Laptops",
     "price": 899.99,
+    "description": "Lightweight laptop for everyday tasks and entertainment.",
+    "specifications": [
+      "1. Processor: Intel Core i5",
+      "2. RAM: 8GB DDR4",
+      "3. Storage: 256GB SSD",
+      "4. Display: 13.3-inch Retina",
+      "5. Battery: 12 hours"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "warranty": "1 year"
+  },
+  {
+    "product_id": 13,
+    "product_title": "UltraBook Pro 15",
+    "product_image": "https://i.ibb.co.com/mXfSMBg/imageks5.jpg",
+    "category": "Laptops",
+    "price": 75.99,
+    "description": "Lightweight laptop for everyday tasks and entertainment.",
+    "specifications": [
+      "1. Processor: Intel Core i5",
+      "2. RAM: 8GB DDR4",
+      "3. Storage: 256GB SSD",
+      "4. Display: 13.3-inch Retina",
+      "5. Battery: 12 hours"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "warranty": "1 year"
+  },
+  {
+    "product_id": 14,
+    "product_title": "Apple company 13",
+    "product_image": "https://i.ibb.co.com/bN32YCM/imageks.jpg",
+    "category": "Laptops",
+    "price": 75.99,
+    "description": "Lightweight laptop for everyday tasks and entertainment.",
+    "specifications": [
+      "1. Processor: Intel Core i5",
+      "2. RAM: 8GB DDR4",
+      "3. Storage: 256GB SSD",
+      "4. Display: 13.3-inch Retina",
+      "5. Battery: 12 hours"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "warranty": "1 year"
+  },
+  {
+    "product_id": 15,
+    "product_title": "LiteBook Air 13",
+    "product_image": "https://i.ibb.co.com/q5DRCy7/imageskk.jpg",
+    "category": "Laptops",
+    "price": 75.99,
+    "description": "Lightweight laptop for everyday tasks and entertainment.",
+    "specifications": [
+      "1. Processor: Intel Core i5",
+      "2. RAM: 8GB DDR4",
+      "3. Storage: 256GB SSD",
+      "4. Display: 13.3-inch Retina",
+      "5. Battery: 12 hours"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "warranty": "1 year"
+  },
+  {
+    "product_id": 16,
+    "product_title": "LiteBook Air 13",
+    "product_image": "https://i.ibb.co.com/HpRrcb0/images.jpg",
+    "category": "Laptops",
+    "price": 75.99,
     "description": "Lightweight laptop for everyday tasks and entertainment.",
     "specifications": [
       "1. Processor: Intel Core i5",
