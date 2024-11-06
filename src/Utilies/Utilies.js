@@ -25,9 +25,17 @@ const addFavorite = product => {
 }
 
 
+const removeFavorite = id => {
+    const favorites = getAllFavorites()
+    const remaining = favorites.filter(coffee => coffee.id !== id)
+    localStorage.setItem('favorites', JSON.stringify(remaining))
+    toast.success('Successfully removed!');
+}
+
+
 //remove a product from local storage
 
-export {addFavorite, getAllFavorites}
+export {addFavorite, getAllFavorites, removeFavorite}
 
 
 // for wishlist====================
@@ -57,5 +65,11 @@ const addWishlist = product => {
 
 
 //remove a product from local storage
+const removeWishlist = id => {
+    const wishlistRemove = getAllFavorites()
+    const remaining = wishlistRemove.filter(item => item.id !== id)
+    localStorage.setItem('whishList', JSON.stringify(remaining))
+    toast.success('Successfully removed!');
+}
 
-export {getAllWishlist, addWishlist}
+export {getAllWishlist, addWishlist, removeWishlist}

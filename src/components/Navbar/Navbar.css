@@ -1,3 +1,5 @@
-/* .active {
+.active{
     background-color: black;
-} */
+    border-radius: 8px;
+    color: white;
+}

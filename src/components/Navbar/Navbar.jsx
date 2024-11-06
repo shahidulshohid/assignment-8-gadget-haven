@@ -1,7 +1,8 @@
+/* eslint-disable react/prop-types */
 import './Navbar.css'
 import { CiShoppingCart, CiHeart  } from "react-icons/ci";
 import { Link, NavLink, useLocation } from "react-router-dom";
-const Navbar = () => {
+const Navbar = ({countCard, countCard2}) => {
   const location = useLocation()
   const navbarClass =
        location.pathname === '/'
@@ -89,14 +90,15 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end">
-        <div className="flex gap-3">
+        <div className="flex ">
           <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiShoppingCart size={20} />
           </div>
-          {/* <p className=' bg-white text-black w-6 h-6 flex justify-center items-center rounded-full'>{data.length}</p> */}
+          <p className=' bg-white text-black w-6 h-6 flex justify-center items-center rounded-full'>{countCard.length}</p>
           <div className="border rounded-full w-10 h-10 flex justify-center items-center bg-white text-black">
           <CiHeart size={20} />
           </div>
+          <p className=' bg-white text-black w-6 h-6 flex justify-center items-center rounded-full'>{countCard2.length}</p>
         </div>
       </div>
     </div>
