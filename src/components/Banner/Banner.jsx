@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 const Banner = () => {
   return (
     <div>
-      <div className="bg-[#9538E2] rounded-b-xl min-h-96">
+      <div className="bg-[#9538E2] rounded-b-xl min-h-96 pt-5">
         <div className=" text-center">
           {/* <div className=""> */}
             <h1 className="text-2xl md:text-4xl font-bold text-white">

@@ -7,6 +7,11 @@
     border-radius: 8px;
     color: white;
 }
+.inActive{
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+}
 
 /* modal css */
 .modal-wrapper {

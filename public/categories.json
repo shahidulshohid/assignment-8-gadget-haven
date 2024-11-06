@@ -1,33 +1,38 @@
 [
     {
       "id": 1,
+      "category": "All Product",
+      "slug": "All Product"
+    },
+    {
+      "id": 2,
       "category": "Laptops",
       "slug": "laptops"
     },
     {
-      "id": 2,
+      "id": 3,
       "category": "Phones",
       "slug": "phones"
     },
     {
-      "id": 3,
+      "id": 4,
       "category": "Accessories",
       "slug": "accessories"
     },
     {
-      "id": 4,
+      "id": 5,
       "category": "Smart Watches",
       "slug": "smart watches"
     },
     {
-      "id": 5,
+      "id": 6,
       "category": "MacBook",
       "slug": "macBook"
     },
     {
-      "id": 6,
-      "category": "Iphone",
-      "slug": "iphone"
+      "id": 7,
+      "category": "Monitor",
+      "slug": "Monitor"
     }
+    
   ]
-  

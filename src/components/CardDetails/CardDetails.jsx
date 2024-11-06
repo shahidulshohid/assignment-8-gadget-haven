@@ -17,8 +17,8 @@ const CardDetails = () => {
     addFavorite(product)
   }
 
-  
   useEffect(() => {
+    document.title = 'Card Details | Gadget Heaven'
     const allData = data.find((card) => card.product_id == id);
     setWishListData(allData);
   }, [data, id]);

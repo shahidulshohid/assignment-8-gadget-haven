@@ -1,4 +1,11 @@
+
+import { useEffect } from "react";
 const ContactPage = () => {
+  
+  useEffect(()=>{
+    document.title = 'Contact Us | Gadget Heaven'
+  },[])
+
   return (
     <div>
       <div className="bg-[#9538E2]">

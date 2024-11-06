@@ -11,6 +11,6 @@
   - 3 key features of my project:
   1. I added a attractive navbar in my project.
   2. I added a created a category section in project. That will help you to search all Gadget items in project and added a add to card btn. That will help you to add the product as you wish.
-  3. I added a contact form, so that you can contact use very easily. etc
+  3. I added a contact form, so that you can contact with use very easily. etc
 
 
